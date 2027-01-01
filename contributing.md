@@ -161,7 +161,7 @@ cinco minutos.
 
 ---
 
-*Ryujinx · Actualizado 2026-12-31 · Compartido bajo licencia MIT*
+*Ryujinx · Actualizado 2027-01-01 · Compartido bajo licencia MIT*
 
 
-Updated 2026-12-31.
+Updated 2027-01-01.
